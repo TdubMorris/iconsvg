@@ -1,0 +1,14 @@
+Label
+Node
+CollisionShape2D
+Area2D
+CharacterBody2D
+TextureRect
+Node2D
+CanvasLayer
+HBoxContainer
+MarginContainer
+WorldEnvironment
+Parallax2D
+Camera2D
+TileMapLayer

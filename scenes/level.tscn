@@ -1,0 +1,41 @@
+[gd_scene load_steps=6 format=3 uid="uid://bj20yvyjgk0fm"]
+
+[ext_resource type="Texture2D" uid="uid://dlx4povcj0hbs" path="res://icon.svg" id="1_mx8sn"]
+[ext_resource type="PackedScene" uid="uid://dmps5pveys085" path="res://scenes/tile_map_layer.tscn" id="2_ppgk2"]
+[ext_resource type="PackedScene" uid="uid://bbyuctqpahw75" path="res://scenes/player.tscn" id="3_2r41h"]
+[ext_resource type="PackedScene" uid="uid://dotqjtehnafaf" path="res://scenes/control.tscn" id="4_klq6b"]
+
+[sub_resource type="Environment" id="Environment_vonw3"]
+background_mode = 3
+glow_enabled = true
+glow_intensity = 3.0
+glow_strength = 2.0
+glow_blend_mode = 1
+glow_hdr_threshold = 0.1
+glow_hdr_scale = 1.0
+glow_hdr_luminance_cap = 0.5
+
+[node name="BasicLevel" type="Node2D"]
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+modulate = Color(0.14044744, 0.14044744, 0.14044744, 1)
+scroll_scale = Vector2(0.5, 0.5)
+repeat_size = Vector2(1280, 1280)
+repeat_times = 3
+
+[node name="Icon" type="Sprite2D" parent="Parallax2D"]
+position = Vector2(44.999996, -91.99999)
+scale = Vector2(10, 10)
+texture = ExtResource("1_mx8sn")
+
+[node name="TileMapLayer" parent="." instance=ExtResource("2_ppgk2")]
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("3_2r41h")]
+position = Vector2(14, -143)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_vonw3")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="Control" parent="CanvasLayer" instance=ExtResource("4_klq6b")]

@@ -1,0 +1,7 @@
+res://scenes/coin.tscn::ce388d7d2133835a30deb03a11aeb1ab::1758323245::res://.godot/exported/133200997/export-96b2131180b71dd158e52c5527d22dd4-coin.scn
+res://scenes/control.tscn::e1affbfa603e5a7ab811d9d6b3c8b8e4::1758323250::res://.godot/exported/133200997/export-adab036241c7c8c2e7e1f14b22ab0617-control.scn
+res://scenes/death_screen.tscn::764f410c4b31035c9a7c3a86db982cd9::1758323255::res://.godot/exported/133200997/export-da697a7ce36191eb82c84ca9320d9702-death_screen.scn
+res://scenes/enemy.tscn::d70e37283165713821642f4af8df6e25::1758323258::res://.godot/exported/133200997/export-a930820ec0ab16db6719aff4daa500f9-enemy.scn
+res://scenes/level.tscn::86eba1e54946813f13ec685cb392b816::1758323269::res://.godot/exported/133200997/export-a0631f9feb269b9ee464fe0e4794e617-level.scn
+res://scenes/player.tscn::3f7df9a1e0b6cfebba520c0441902912::1758323265::res://.godot/exported/133200997/export-234fb6894ec6226e856ab7f825500d3d-player.scn
+res://scenes/tile_map_layer.tscn::cf566535ab10f7df9c49ed2eb3317c77::1758323372::res://.godot/exported/133200997/export-6ece9f8c07b69e3f106da0ce996922c0-tile_map_layer.scn

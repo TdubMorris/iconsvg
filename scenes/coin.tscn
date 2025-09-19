@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://ceoyy0550sqmh"]
+
+[ext_resource type="Script" uid="uid://baiqaix86rvoa" path="res://scripts/coin.gd" id="1_0t63x"]
+[ext_resource type="Texture2D" uid="uid://dlx4povcj0hbs" path="res://icon.svg" id="1_d5gmh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0t63x"]
+size = Vector2(6, 12)
+
+[node name="Coin" type="Area2D"]
+script = ExtResource("1_0t63x")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_0t63x")
+
+[node name="Icon" type="Sprite2D" parent="."]
+modulate = Color(1, 1, 0, 1)
+scale = Vector2(0.05, 0.1)
+texture = ExtResource("1_d5gmh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
